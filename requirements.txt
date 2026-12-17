@@ -1,0 +1,6 @@
+gymnasium==1.4.0
+numpy==2.2.6
+pandas==2.3.3
+pillow==12.3.0
+pygame==2.6.1
+streamlit==1.65.0
